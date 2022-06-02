@@ -29,12 +29,12 @@ In Code quality, it shows 4 quantities which are -
 It is an information about both the work they have completed on a project and the work that is yet to be done within a given time period.
 Burndown details are taken from sprint details of a team from JIRA.
 Details showed in burndown are mentioned below -
-* burndown: It reports where we stand on the implementation of work within a given time period.
 
-Possible value are -
-* Ahead Time: Work done is more than expected.
-* Behind Time: Work done is less than expected.
-* On Time: Work done is equal to expected.
+* burndown: It reports where we stand on the implementation of work within a given time period.
+  Possible value are -
+   * Ahead Time: Work done is more than expected.
+   * Behind Time: Work done is less than expected.
+   * On Time: Work done is equal to expected.
 * Remaining Duration: It shows the remaining duration along with unit of the sprint.
 * Remaining Work: It shows the remaining work of the sprint.
 * Updated Date: It shows the last updated date of the sprint.
