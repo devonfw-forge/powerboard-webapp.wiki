@@ -11,7 +11,7 @@ Dashboard shows 5 KPI's, Team Status and sprint details of the team.
 		* Potential Risk: It is an uncertain stage that may or may not go as planned.
 	Team Status is calculated based on client satisfaction, burndown and velocity.
 
-### Sprint Details
+Sprint Details
 	A sprint is a short, time-boxed period when a scrum team works to complete a set amount of work.
 	Below attributes are shown in sprint -
 		* Sprint: Sprint indicates the Current Sprint Number / ID.
