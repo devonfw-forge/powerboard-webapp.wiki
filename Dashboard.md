@@ -4,10 +4,10 @@ The dashboard is a visual display of Key Performance Indicators for a team. Belo
 
 ### Team Spirit 
 It shows the rating from 1 to 10 of a team's fellowship, support and team work. Team Spirit rating is taken from Team Spirit Application which has the responsibility to gather the team spirit rating of the team.
-According to the rating, 3 emoji's will appear -
-		* Sad: Represented for low rating and filled with red color.
-		* Neutral: Represented for medium rating and filled with yellow.
-		* Happy: Represented for high rating and filled with green.
+According to the rating, emoji will appear -
+* Sad: Represented for low rating and filled with red color.
+* Neutral: Represented for medium rating and filled with yellow.
+* Happy: Represented for high rating and filled with green.
 		
 ### Client Satisfaction
 	It shows the rating from 1 to 10 that determines how happy the clients are with the project. 
