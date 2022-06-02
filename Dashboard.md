@@ -4,19 +4,18 @@ The dashboard is a visual display of Key Performance Indicators for a team. Belo
 
 ### Team Spirit 
 It shows the rating from 1 to 10 of a team's fellowship, support and team work. Team Spirit rating is taken from Team Spirit Application which has the responsibility to gather the team spirit rating of the team.
+
 According to the rating, emoji will appear -
 * Sad: Represented for low rating and filled with red color.
 * Neutral: Represented for medium rating and filled with yellow.
 * Happy: Represented for high rating and filled with green.
 		
 ### Client Satisfaction
-	It shows the rating from 1 to 10 that determines how happy the clients are with the project. 
-	This rating is derived from OTACE which collects the client satisfaction rating.
-	According to the rating, emoji's will appear similar to team spirit.
+It shows the rating from 1 to 10 that determines how happy the clients are with the project. This rating is derived from OTACE which collects the client satisfaction rating. According to the rating, emoji's will appear similar to team spirit.
 
 ### Code quality
-	Code quality is a metric that can be used to classify code as good or bad. 
-	Code Quality has been taken from [SonarQube](https://www.sonarqube.org/) (An open-source platform developed by Sonar Source for continuous inspection of code quality. 
+Code quality is a metric that can be used to classify code as good or bad. 
+Code Quality has been taken from [SonarQube](https://www.sonarqube.org/) (An open-source platform developed by Sonar Source for continuous inspection of code quality. 
 	Sonar does static code analysis, which provides a detailed report of bugs, code smells, vulnerabilities, code duplications).
 	In Code quality, it shows 4 quantities which are -
 		* Bugs: Number of bug (A coding mistake that can lead to an error or unexpected behavior at runtime) issues.
