@@ -27,7 +27,7 @@ In Code quality, it shows 4 quantities which are -
 
 ### Burndown
 It is an information about both the work they have completed on a project and the work that is yet to be done within a given time period.
-Burndown details are taken from sprint details of a team from JIRA.
+Burndown details are taken from sprint details of a team from [JIRA](https://e-3d-jira2.capgemini.com/).
 Details showed in burndown are mentioned below -
 
 * burndown: It reports where we stand on the implementation of work within a given time period.
@@ -41,7 +41,7 @@ Details showed in burndown are mentioned below -
 
 ### Velocity
 Velocity is a simple calculation measuring units of work completed in a given timeframe.
-Velocity taken from sprint details of a team from JIRA.
+Velocity taken from sprint details of a team from [JIRA](https://e-3d-jira2.capgemini.com/).
 
 Details showed in velocity are mentioned below -
 * Average Velocity: It is an average of all previous sprints. It is calculated from all sprints of a team.
