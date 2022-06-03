@@ -26,5 +26,17 @@ The admin can perform the following operation for configure links for a team :
   type, Link URL) are filled and link is added for the team.
 * **Delete Link**<br />
   The admin can delete a link for a team by clicking on the delete icon.
+
+## Multimedia
+In this section the admin can configure images and videos for a team.
+The admin can perform the following operations
+* New Folder<br />
+On clicking the "New Folder" button, the admin can add a new folder to the multimedia.
+
+* Add File<br />
+On clicking the "Add File" button the admin can add a multimedia file(image or video) for a team.
+
+* Add To Slideshow<br />
+
   
 
