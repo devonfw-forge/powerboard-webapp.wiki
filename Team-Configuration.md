@@ -30,13 +30,13 @@ The admin can perform the following operation for configure links for a team :
 ## Multimedia
 In this section the admin can configure images and videos for a team.
 The admin can perform the following operations
-* New Folder<br />
+* **New Folder**<br />
 On clicking the "New Folder" button, the admin can add a new folder to the multimedia.
 
-* Add File<br />
+* **Add File**<br />
 On clicking the "Add File" button the admin can add a multimedia file(image or video) for a team.
 
-* Add To Slideshow<br />
+* **Add To Slideshow**<br />
 
   
 
