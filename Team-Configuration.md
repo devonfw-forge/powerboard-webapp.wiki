@@ -38,5 +38,8 @@ On clicking the "Add File" button the admin can add a multimedia file(image or v
 
 * **Add To Slideshow**<br />
 The admin can add specific multimedia files to display in the slideshow. To do this the admin can select the desired folder or files by checking the checkbox and then click on the "Add To Slideshow" button as a result these selected files will be displayed on the slideshow.
+
+## Data Upload
+
   
 
