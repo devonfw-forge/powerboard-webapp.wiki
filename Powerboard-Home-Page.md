@@ -1,1 +1,12 @@
-Display list of projects
+## Home
+The Powerboard Home screen displays projects under various AD centers.
+
+Further this screen is divided into 2 sections as listed below
+
+## Yours Projects
+This section is viewed by the team admin and team members.
+It displays all the projects that the team admin and team member are associated with.
+
+## All projects
+This section is view by all the users irrespective of their roles.
+It displays a dropdown, where the user can select a particular AD center and view all the projects under that AD center.
