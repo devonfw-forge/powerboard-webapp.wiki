@@ -1,6 +1,7 @@
 ## Team Configuration
 The system admin and team admin can configure the team details for a particular team.
-The configuration side menu consists of 5 tabs
+
+The configuration side menu consists of the following 5 tabs:
 
 ## Edit Team
 In this section team code, project key and team logo can be configured.
