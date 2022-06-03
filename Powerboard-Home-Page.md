@@ -1,5 +1,5 @@
 ## Home
-The Powerboard Home screen displays projects under various AD centers.
+The Powerboard Home screen displays list of projects under various AD centers. On clicking on these projects the user is navigated to the dashboard of the respective project.
 
 Further this screen is divided into 2 sections as listed below
 
