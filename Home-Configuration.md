@@ -4,12 +4,16 @@ In this screen, the admin can perform the following actions:
 
 * **Add Team**
 The admin can add a Team by clicking on "Add Team" Button on the right top corner. 
-On clicking this button, opens a model where the details of the team -
-    1. Team Name
-    2. Team Code
-    3. Project Key
-    4. AdCenter
-    5. Team Logo (Optional)
+On clicking this button, opens a model where the details of the team:
+    * Team Name
+    * Team Code
+    * Project Key
+    * AdCenter
+    * Team Logo (Optional)
+By submitting above details, the team will be added.
 
+* **Edit Team**
+The admin can edit the team details by clicking on the edit icon (pencil icon).
+Upon clicking on this icon, it navigates the admin to "Team Configuration" page.
 
 
