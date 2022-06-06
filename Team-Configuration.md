@@ -35,7 +35,7 @@ On clicking the "New Folder" button, the admin can add a new folder to the multi
 On clicking the "Add File" button the admin can add a multimedia file(image or video) for a team.
 
 * **Add To Slideshow**<br />
-The admin can add specific multimedia files to display in the slideshow. To do this the admin can select the desired folder or files by checking the checkbox and then click on the "Add To Slideshow" button as a result these selected files will be displayed on the slideshow.
+The admin can add specific multimedia files to display in the slideshow. To do this the admin can select the desired folder or files by checking the checkbox and then click on the "Add To Slideshow" button as a result these selected files will be displayed in the slideshow.
 
 ## Data Upload
 The admin can upload data manually for JIRA, Sonar and Client satisfaction in the following way:
