@@ -10,7 +10,7 @@ In this section team code, project key and team logo can be configured.
 This section displays the list of all members of the particular team.
 The admin can perform the following operation for a member of a team:
 * **Add Member**    
-        Upon clicking on the "Add Member" button on the right top corner opens a model, where the detail of the member(Username, Email Id, role) are 
+        Upon clicking on the "Add Member" button on the right top corner opens a model, where the details of the member(Username, Email Id, role) are 
         filled and member is added to the team.
 * **Delete Member**<br />
      The admin can delete a member from a team by clicking on the delete icon.
@@ -40,6 +40,16 @@ On clicking the "Add File" button the admin can add a multimedia file(image or v
 The admin can add specific multimedia files to display in the slideshow. To do this the admin can select the desired folder or files by checking the checkbox and then click on the "Add To Slideshow" button as a result these selected files will be displayed on the slideshow.
 
 ## Data Upload
+The admin can upload data manually for JIRA, Sonar and Client satisfaction in the following way:
+
+* **JIRA**<br />
+The JIRA data for a team can be uploaded manually by uploading an xlsx file with the required data for a particular sprint.
+
+* **SONAR**<br />
+The Sonar data for a team can be uploaded manually by uploading an JSON file with the required data for a particular sprint.
+
+* **Client Satisfaction**<br />
+The admin can give a client satisfaction rating by submitting a value between 1 - 10.
 
   
 
