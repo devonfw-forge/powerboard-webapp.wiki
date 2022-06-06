@@ -18,10 +18,10 @@ The admin can perform the following operation for a member of a team:
 
 ## Links
 This section displays list of all links for a team
-The admin can perform the following operation for configure links for a team :
+The admin can perform the following operation to configure links for a team :
 * **Add Link**<br />
-  The admin can add a link by clicking on the add link button. Upon clicking this button opens a popup scrren, where the detail of the links(Link name, Link 
-  type, Link URL) are filled and link is added for the team.
+  The admin can add a link by clicking on the add link button. Upon clicking this button opens a popup screen, where the detail of the links(Link name, Link type, Link URL) are filled and link is added for the team.
+
 * **Delete Link**<br />
   The admin can delete a link for a team by clicking on the delete icon.
 
@@ -42,6 +42,16 @@ The admin can upload data manually for JIRA, Sonar and Client satisfaction in th
 
 * **JIRA**<br />
 The JIRA data for a team can be uploaded manually by uploading an xlsx file with the required data for a particular sprint.
+The xlsx file should include following columns details:
+  * sprintNumber
+  * name
+  * state
+  * startDate
+  * endDate
+  * committed
+  * completed
+  * workUnit
+  * dateTime
 
 * **SONAR**<br />
 The Sonar data for a team can be uploaded manually by uploading an JSON file with the required data for a particular sprint.
