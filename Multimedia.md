@@ -8,7 +8,7 @@ On the left hand side of the screen we can see a menu which displays the See all
 **See all**    
  On clicking this tab in the menu, it displays all the images and videos of all the folders.
 
-**Home**
+**Home**<br/>
  On clicking the Home tab, it displays all images and videos which are not part of any folder.
 
 **Folder**  
