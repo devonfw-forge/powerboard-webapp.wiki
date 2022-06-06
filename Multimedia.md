@@ -13,16 +13,3 @@ On the left hand side of the screen we can see a menu which displays the See all
 
 **Folder**  
 On clicking a particular folder, it displays all images and videos which are present in the respective folder.
-
-
-
-
-## Multimedia View
-It displays multimedia file (image or video) in enlarged view. It has next and previous icons with the help of which the user can move through multimedia file accordingly. 
-It has inbuilt video player where videos can play, pause and stop.
-
-
-## Multimedia Thumbnails
-Below the enlarged view we display the thumbnails for the multimedia files.
-It allows user to navigate through a collection of images and videos in a sequential fashion, moving to the previous/next one through the arrows on the sides.
-
