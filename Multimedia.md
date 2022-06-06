@@ -1,6 +1,6 @@
 ## Multimedia
 
-This screen displays various folders containing images and videos.
+This screen displays folders containing images and videos for a team.
 
 ## Multimedia menu
 On the left hand side of the screen we can see a menu which displays the See all, Home and list of folders.
@@ -13,6 +13,9 @@ On the left hand side of the screen we can see a menu which displays the See all
 
 **Folder**  
 On clicking a particular folder, it displays all images and videos which are present in the respective folder.
+
+
+
 
 ## Multimedia View
 It displays multimedia file (image or video) in enlarged view. It has next and previous icons with the help of which the user can move through multimedia file accordingly. 
