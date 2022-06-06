@@ -2,7 +2,7 @@
 This page displays all the teams associated with the POWERBOARD. This screen is only appears to System Admin.
 In this screen, the admin can perform the following actions:
 
-* **Add Team**
+* **Add Team** <br/>
 The admin can add a Team by clicking on "Add Team" Button on the right top corner. 
 On clicking this button, opens a model where the details of the team:
     * Team Name
@@ -12,8 +12,12 @@ On clicking this button, opens a model where the details of the team:
     * Team Logo (Optional)
 By submitting above details, the team will be added.
 
-* **Edit Team**
+* **Edit Team** <br/>
 The admin can edit the team details by clicking on the edit icon (pencil icon).
 Upon clicking on this icon, it navigates the admin to [Team Configuration](https://github.com/devonfw-forge/powerboard-webapp/wiki/Team-Configuration) page.
+
+* **Delete Team** <br/>
+The admin can delete a team by clicking the delete icon.
+
 
 
