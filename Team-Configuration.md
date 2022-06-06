@@ -1,5 +1,6 @@
 ## Team Configuration
 The system admin and team admin can configure the team details for a particular team.
+The admin can navigate to team configuration by clicking on the "configuration" icon(setting icon).
 
 The configuration menu consists of the following 5 options:
 
