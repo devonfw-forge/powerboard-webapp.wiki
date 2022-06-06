@@ -1,10 +1,10 @@
 # Home Configuration
-This page displays all the teams associated with the POWERBOARD. This screen is only appears to System Admin.
+This page displays all the teams associated with the POWERBOARD. This screen is only viewed by System Admin.
 In this screen, the admin can perform the following actions:
 
 * **Add Team** <br/>
 The admin can add a Team by clicking on "Add Team" Button on the right top corner. 
-On clicking this button, opens a model where the details of the team:
+On clicking this button, opens a popup screen where the details of the team:
     * Team Name
     * Team Code
     * Project Key
