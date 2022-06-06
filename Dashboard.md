@@ -1,4 +1,4 @@
- # POWERBOARD
+
 ## Dashboard
 The dashboard is a visual display of Key Performance Indicators for a team. Below are the 5 KPI's displayed on the dashboard.
 
