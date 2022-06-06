@@ -14,6 +14,6 @@ By submitting above details, the team will be added.
 
 * **Edit Team**
 The admin can edit the team details by clicking on the edit icon (pencil icon).
-Upon clicking on this icon, it navigates the admin to "Team Configuration" page.
+Upon clicking on this icon, it navigates the admin to [Team Configuration](https://github.com/devonfw-forge/powerboard-webapp/wiki/Team-Configuration) page.
 
 
