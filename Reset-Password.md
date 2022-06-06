@@ -1,3 +1,11 @@
 ## Reset Password
 
-The user is navigated
+When a new user logs into the Powerboard application using system generated credentials, they are navigated to the reset password screen.
+The user can set a new password here by submitting the below details:
+* Old Password
+* New Password
+* Confirm Password
+
+Upon submitting the above the details new password is set and the user is navigated to the login screen.
+
+The user can skip this step by clicking on the "Cancel" button.
