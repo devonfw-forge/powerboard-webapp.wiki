@@ -14,14 +14,13 @@ The admin can perform the following operation for a member of a team:
 * **Delete Member**<br />
      The admin can delete a member from a team by clicking on the delete icon.
 * **Update Role**<br />
-         The admin can update the role of a member by clicking on the edit icon(pencil icon).Upon clicking on this edit icon, it opens a model where 
-         the admin can choose the role from the dropdown.
+         The admin can update the role of a member by clicking on the edit icon(pencil icon).Upon clicking on this edit icon, it opens a popup screen where the admin can choose the role from the dropdown.
 
 ## Links
 This section displays list of all links for a team
 The admin can perform the following operation for configure links for a team :
 * **Add Link**<br />
-  The admin can add a link by clicking on the add link button. Upon clicking this button opens a model, where the detail of the links(Link name, Link 
+  The admin can add a link by clicking on the add link button. Upon clicking this button opens a popup scrren, where the detail of the links(Link name, Link 
   type, Link URL) are filled and link is added for the team.
 * **Delete Link**<br />
   The admin can delete a link for a team by clicking on the delete icon.
