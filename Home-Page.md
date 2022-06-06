@@ -1,5 +1,7 @@
 ## Home
+The user can navigate to the Home page by clicking on the home icon.
 The Powerboard Home screen displays list of projects under various AD centers. Upon clicking on these projects the user is navigated to the [Dashboard](https://github.com/devonfw-forge/powerboard-webapp/wiki/Dashboard) of the respective project.
+
 
 Further this screen is divided into 2 sections as listed below
 
