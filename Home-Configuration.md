@@ -2,6 +2,9 @@
 
 <img width="900" alt="HomeConfiguration" src="https://user-images.githubusercontent.com/74342449/173334671-a0d27a31-b7e8-428b-b5de-3320e2fba564.PNG">
 
+***
+
+
 This page displays all the teams associated with the POWERBOARD. This screen is only viewed by System Admin.
 In this screen, the admin can perform the following actions:
 
