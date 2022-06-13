@@ -1,5 +1,8 @@
 
 ## Dashboard
+<img width="900" alt="Dashboard" src="https://user-images.githubusercontent.com/74342449/173334366-65acf657-7703-4d3f-a8ab-5b38ee8b8350.PNG">
+
+
 The dashboard is a visual display of Key Performance Indicators for a team. Below are the 5 KPI's displayed on the dashboard.
 
 ### Team Spirit 
