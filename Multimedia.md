@@ -1,4 +1,8 @@
 ## Multimedia
+<img width="900" alt="Multimedia" src="https://user-images.githubusercontent.com/74342449/173336095-98abd81b-c495-43ae-bc41-4360e57913a7.PNG">
+
+***
+
 
 This screen displays folders containing images and videos for a team.
 
