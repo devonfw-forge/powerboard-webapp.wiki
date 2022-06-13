@@ -1,8 +1,4 @@
 ## Team Configuration
-<img width="900" alt="TeamConfiguration" src="https://user-images.githubusercontent.com/74342449/173336442-1738b179-47ed-4816-ba6b-bcb43ab4bcce.PNG">
-
-***
-
 
 The system admin and team admin can configure the team details for a particular team.
 The admin can navigate to team configuration by clicking on the "configuration" icon(setting icon).
@@ -10,9 +6,18 @@ The admin can navigate to team configuration by clicking on the "configuration" 
 The configuration menu consists of the following 5 options:
 
 ## Edit Team
+<img width="900" alt="TeamConfiguration" src="https://user-images.githubusercontent.com/74342449/173336442-1738b179-47ed-4816-ba6b-bcb43ab4bcce.PNG">
+
+***
+
 In this section team code, project key and team logo can be configured.
 
 ## View Members
+
+<img width="900" alt="ViewMembers" src="https://user-images.githubusercontent.com/74342449/173337377-078c8244-e64f-4224-8e1d-945f6657d3bb.PNG">
+
+***
+
 This section displays the list of all members of the particular team.
 The admin can perform the following operation for a member of a team:
 * **Add Member**    
@@ -23,6 +28,11 @@ The admin can perform the following operation for a member of a team:
          The admin can update the role of a member by clicking on the edit icon(pencil icon).Upon clicking on this edit icon, it opens a popup screen where the admin can choose the role from the dropdown.
 
 ## Links
+
+<img width="900" alt="LinksConfig" src="https://user-images.githubusercontent.com/74342449/173337439-1dc23d12-c267-46df-935b-7aa74df15ffe.PNG">
+
+***
+
 This section displays list of all links for a team
 The admin can perform the following operation to configure links for a team :
 * **Add Link**<br />
@@ -32,6 +42,11 @@ The admin can perform the following operation to configure links for a team :
   The admin can delete a link for a team by clicking on the delete icon.
 
 ## Multimedia
+
+<img width="900" alt="MultimediaConfig" src="https://user-images.githubusercontent.com/74342449/173337558-7f4a51be-ebe2-4ff1-b406-062c3c782279.PNG">
+
+***
+
 In this section the admin can configure images and videos for a team.
 The admin can perform the following operations
 * **New Folder**<br />
@@ -44,6 +59,11 @@ On clicking the "Add File" button the admin can add a multimedia file(image or v
 The admin can add specific multimedia files to display in the slideshow. To do this the admin can select the desired folder or files by checking the checkbox and then click on the "Add To Slideshow" button as a result these selected files will be displayed in the slideshow.
 
 ## Data Upload
+
+<img width="900" alt="DataUpload" src="https://user-images.githubusercontent.com/74342449/173337618-da57dd2e-d71c-4640-875b-767d38b8867b.PNG">
+
+***
+
 The admin can upload data manually for JIRA, Sonar and Client satisfaction in the following way:
 
 * **JIRA**<br />
