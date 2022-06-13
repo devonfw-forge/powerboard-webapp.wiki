@@ -1,5 +1,6 @@
  ## Login
-![Screenshot (33)](https://user-images.githubusercontent.com/74342449/173321612-fb81ba0a-5db2-43f2-b853-8b13369502ea.png)
+
+<img width="800" alt="LoginScreen" src="https://user-images.githubusercontent.com/74342449/173327529-142ebd1e-7ce6-498e-aaeb-93451cd0f659.PNG">
 
  ### Default Login
 The user can log into the Powerboard application by providing valid credentials.
