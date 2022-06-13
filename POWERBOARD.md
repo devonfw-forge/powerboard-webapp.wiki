@@ -1,4 +1,10 @@
 
+Below is the site map for the Powerboard application
+
+<img width="912" alt="SiteMap" src="https://user-images.githubusercontent.com/74342449/173339341-c6b8747a-f491-4734-8d58-f20f884438f2.PNG">
+
+***
+
 
 The POWERBOARD consists of the following screens:
 * [Login](https://github.com/devonfw-forge/powerboard-webapp/wiki/Login)
