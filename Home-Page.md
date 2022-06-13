@@ -1,4 +1,7 @@
 ## Home
+<img width="900" alt="HomePage" src="https://user-images.githubusercontent.com/74342449/173335276-e2cdaea0-8a84-43ad-9e38-479785e2b51f.PNG">
+
+
 The user can navigate to the Home page by clicking on the home icon.
 The Powerboard Home screen displays list of projects under various AD centers. Upon clicking on these projects the user is navigated to the [Dashboard](https://github.com/devonfw-forge/powerboard-webapp/wiki/Dashboard) of the respective project.
 
