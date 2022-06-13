@@ -1,4 +1,9 @@
 ## Team Configuration
+<img width="900" alt="TeamConfiguration" src="https://user-images.githubusercontent.com/74342449/173336442-1738b179-47ed-4816-ba6b-bcb43ab4bcce.PNG">
+
+***
+
+
 The system admin and team admin can configure the team details for a particular team.
 The admin can navigate to team configuration by clicking on the "configuration" icon(setting icon).
 
