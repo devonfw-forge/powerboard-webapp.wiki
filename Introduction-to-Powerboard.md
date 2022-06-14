@@ -4,10 +4,11 @@ Powerboard is an application which gives brief information of various teams unde
 We can also view this application on a big screen using electron app.
 It gives a quick view on the ongoing status of the team.
 It displays all the neccessary information of a team to access at a single place.
-- Dashboard
-- Links
-- Multimedia
+*  Dashboard
+*  Links
+*  Multimedia<br />
 It has slideshow feature to display dashboard and multimedia for a team.
-Powerboard has screens to configure all teams and it is setup by admin's.
+
+We also can also configure teams which is done by the admin.
 - Add/remove team configuration
 - Team configuration
