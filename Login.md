@@ -1,5 +1,5 @@
  ## Login
-<img width="304" alt="LoginScreenNew" src="https://user-images.githubusercontent.com/74342449/173494584-41d1d0ac-3e99-4dc1-a53b-8354b27c6a84.png">
+<img width="250" alt="LoginScreenNew" src="https://user-images.githubusercontent.com/74342449/173494584-41d1d0ac-3e99-4dc1-a53b-8354b27c6a84.png">
 
 
 
