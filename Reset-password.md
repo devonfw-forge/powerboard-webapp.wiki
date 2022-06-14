@@ -1,4 +1,4 @@
-## Reset Password
+## Reset password
 
 <img width="900" alt="ResetPassword" src="https://user-images.githubusercontent.com/74342449/173339132-cb7de098-0328-454e-9c90-d882814d7f70.PNG">
 
