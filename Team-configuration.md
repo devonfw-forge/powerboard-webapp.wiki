@@ -84,7 +84,6 @@ The admin can add specific multimedia files to display in the slideshow. To do t
 
 <img width="900" alt="DataUpload" src="https://user-images.githubusercontent.com/74342449/173337618-da57dd2e-d71c-4640-875b-767d38b8867b.PNG">
 
-***
 
 The admin can upload data manually for JIRA, Sonar and Client satisfaction in the following way:
 
