@@ -1,4 +1,4 @@
- ## Add/Remove team configuration
+ ## Add or remove team configuration
 
 <img width="900" alt="HomeConfiguration" src="https://user-images.githubusercontent.com/74342449/173334671-a0d27a31-b7e8-428b-b5de-3320e2fba564.PNG">
 
