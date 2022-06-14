@@ -12,7 +12,7 @@ Following are the various roles
 This user can login and view various projects under different ADC.
 
 **Team admin**
-This user can view various projects and also configure team data.
+This user can view various projects and also configure team.
 
 **System admin**
 System admin is the master user he can register a team and also configure it.
