@@ -1,4 +1,4 @@
-## Team Configuration
+## Team configuration
 
 The system admin and team admin can configure the team details for a particular team.
 The admin can navigate to team configuration by clicking on the "configuration" icon(setting icon).
