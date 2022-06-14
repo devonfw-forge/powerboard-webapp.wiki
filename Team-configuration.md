@@ -38,8 +38,9 @@ The admin can update the role of a member by clicking on the edit icon(pencil ic
 
 ## Links
 
-<img width="900" alt="LinksConfig" src="https://user-images.githubusercontent.com/74342449/173337439-1dc23d12-c267-46df-935b-7aa74df15ffe.PNG">
-This section displays list of all links for a team
+<img width="900" alt="LinksConfig" src="https://user-images.githubusercontent.com/74342449/173337439-1dc23d12-c267-46df-935b-7aa74df15ffe.PNG"><br />
+This section displays list of all links for a team<br />
+
 ***
 
 The admin can perform the following operation to configure links for a team :
