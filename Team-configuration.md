@@ -71,14 +71,13 @@ The admin can perform the following operations:
 <img width="377" alt="addFolder" src="https://user-images.githubusercontent.com/74342449/173539913-7fbaa706-6167-42e5-bfdc-c349e9de464a.PNG">
 
 ***
-
-On clicking the "New Folder" button, the admin can add a new folder to the multimedia.
+On clicking the "New Folder" button opens a popup screen, where the admin can add a new folder to the multimedia.
 
 * **Add File**<br />
 
 <img width="494" alt="AddFile" src="https://user-images.githubusercontent.com/74342449/173542912-ba9fdd93-9c92-48da-ada0-d59158eff330.PNG">
 
-On clicking the "Add File" button the admin can add a multimedia file(image or video) for a team.
+On clicking the "Add File" button opens a popup screen the admin can add a multimedia file(image or video) for a team.
 
 * **Add To Slideshow**<br />
 The admin can add specific multimedia files to display in the slideshow. To do this the admin can select the desired folder or files by checking the checkbox and then click on the "Add To Slideshow" button as a result these selected files will be displayed in the slideshow.
