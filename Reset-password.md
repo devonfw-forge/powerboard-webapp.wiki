@@ -13,3 +13,4 @@ The user can set a new password here by submitting the below details:
 Upon submitting the above details new password is set and the user is navigated to the [Login](https://github.com/devonfw-forge/powerboard-webapp/wiki/Login) screen.
 
 The user can skip reset password step by clicking on the "Cancel" button.
+The user is navigated to the reset password screen on login until they reset their password.
