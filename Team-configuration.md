@@ -64,13 +64,13 @@ The admin can perform the following operations:
 
 * **New Folder**<br />
 
-<img width="377" alt="addFolder" src="https://user-images.githubusercontent.com/74342449/173539913-7fbaa706-6167-42e5-bfdc-c349e9de464a.PNG">
+<img width="377" alt="addFolder" src="https://user-images.githubusercontent.com/74342449/173539913-7fbaa706-6167-42e5-bfdc-c349e9de464a.PNG"><br />
 On clicking the "New Folder" button opens a popup screen, where the admin can add a new folder to the multimedia.
 ***
 
 * **Add File**<br />
 
-<img width="494" alt="AddFile" src="https://user-images.githubusercontent.com/74342449/173542912-ba9fdd93-9c92-48da-ada0-d59158eff330.PNG">
+<img width="494" alt="AddFile" src="https://user-images.githubusercontent.com/74342449/173542912-ba9fdd93-9c92-48da-ada0-d59158eff330.PNG"><br />
 On clicking the "Add File" button opens a popup screen the admin can add a multimedia file(image or video) for a team.
 ***
 
