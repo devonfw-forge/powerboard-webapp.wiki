@@ -75,6 +75,9 @@ The admin can perform the following operations:
 On clicking the "New Folder" button, the admin can add a new folder to the multimedia.
 
 * **Add File**<br />
+
+<img width="494" alt="AddFile" src="https://user-images.githubusercontent.com/74342449/173542912-ba9fdd93-9c92-48da-ada0-d59158eff330.PNG">
+
 On clicking the "Add File" button the admin can add a multimedia file(image or video) for a team.
 
 * **Add To Slideshow**<br />
