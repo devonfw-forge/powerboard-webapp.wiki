@@ -95,11 +95,13 @@ The admin can upload data manually for JIRA, Sonar and Client satisfaction in th
 
 The JIRA data for a team can be uploaded manually by uploading an xlsx file with the required data for a particular sprint.
 
+
 * **SONAR**<br />
 <img width="571" alt="UploadSonar" src="https://user-images.githubusercontent.com/74342449/173540044-b9dd580d-97a0-412f-b18e-6410943d5a46.PNG">
 
 ***
 The Sonar data for a team can be uploaded manually by uploading an JSON file with the required data for a particular sprint.
+
 
 * **Client Satisfaction**<br />
 
