@@ -20,22 +20,23 @@ In this section team code, project key and team logo can be configured.
 
 This section displays the list of all members of the particular team.
 The admin can perform the following operation for a member of a team:
+
+
 * **Add Member**    
 
 <img width="567" alt="addMember" src="https://user-images.githubusercontent.com/74342449/173539490-0580f3f0-c120-49f1-9822-2eb6775a2151.PNG">
 
 ***
+Upon clicking on the "Add Member" button on the right top corner opens a popup screen, where the details of the member(Username, Email Id, role) are filled and member is added to the team.
 
-
-        Upon clicking on the "Add Member" button on the right top corner opens a popup screen, where the details of the member(Username, Email Id, role) are filled and member is added to the team.
 * **Delete Member**<br />
      The admin can delete a member from a team by clicking on the delete icon.
+
 * **Update Role**<br />
 <img width="421" alt="updateRole" src="https://user-images.githubusercontent.com/74342449/173539770-7e317add-a5a1-4fd2-a655-99771e3cf3fc.PNG">
 
 ***
-
-         The admin can update the role of a member by clicking on the edit icon(pencil icon).Upon clicking on this edit icon, it opens a popup screen where the admin can choose the role from the dropdown.
+The admin can update the role of a member by clicking on the edit icon(pencil icon).Upon clicking on this edit icon, it opens a popup screen where the admin can choose the role from the dropdown.
 
 ## Links
 
@@ -45,13 +46,13 @@ The admin can perform the following operation for a member of a team:
 
 This section displays list of all links for a team
 The admin can perform the following operation to configure links for a team :
+
 * **Add Link**<br />
 <img width="562" alt="addLinks" src="https://user-images.githubusercontent.com/74342449/173539850-77f0b565-300a-4598-bd09-a73ea7ffd5c0.PNG">
 
 ***
 
-
-  The admin can add a link by clicking on the add link button. Upon clicking this button opens a popup screen, where the detail of the links(Link name, Link type, Link URL) are filled and link is added for the team.
+The admin can add a link by clicking on the add link button. Upon clicking this button opens a popup screen, where the detail of the links(Link name, Link type, Link URL) are filled and link is added for the team.
 
 * **Delete Link**<br />
   The admin can delete a link for a team by clicking on the delete icon.
@@ -63,7 +64,8 @@ The admin can perform the following operation to configure links for a team :
 ***
 
 In this section the admin can configure images and videos for a team.
-The admin can perform the following operations
+The admin can perform the following operations:
+
 * **New Folder**<br />
 
 <img width="377" alt="addFolder" src="https://user-images.githubusercontent.com/74342449/173539913-7fbaa706-6167-42e5-bfdc-c349e9de464a.PNG">
@@ -104,7 +106,6 @@ The Sonar data for a team can be uploaded manually by uploading an JSON file wit
 <img width="609" alt="ClientRating" src="https://user-images.githubusercontent.com/74342449/173540258-b77b92b9-442a-4aaa-a9a6-5c9b423eaaac.PNG">
 
 ***
-
 The admin can give a client satisfaction rating by submitting a value between 1 - 10.
 
   
