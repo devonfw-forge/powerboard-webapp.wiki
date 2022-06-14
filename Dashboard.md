@@ -1,14 +1,14 @@
 
 ## Dashboard
-<img width="900" alt="Dashboard" src="https://user-images.githubusercontent.com/74342449/173334366-65acf657-7703-4d3f-a8ab-5b38ee8b8350.PNG">
-
-***
-
-
 
 The dashboard is a visual display of Key Performance Indicators for a team. Below are the 5 KPI's displayed on the dashboard.
 
 ### Team Spirit 
+
+<img width="399" alt="TeamSpirit" src="https://user-images.githubusercontent.com/74342449/173515860-5448f601-9bbd-4241-8423-3bbc006003d5.PNG">
+
+***
+
 It shows the rating from 1 to 10 of a team's fellowship, support and team work. Team Spirit rating is taken from Team Spirit Application which has the responsibility to gather the team spirit rating of the team.
 
 According to the rating, emoji will appear -
@@ -17,11 +17,21 @@ According to the rating, emoji will appear -
 * Happy: Represented for high rating and filled with green.
 		
 ### Client Satisfaction
+<img width="394" alt="ClientSatisfaction" src="https://user-images.githubusercontent.com/74342449/173516172-a849db22-66d9-4f62-b464-863378eb6c39.PNG">
+
+***
+
+
 It shows the rating from 1 to 10 that determines how happy the clients are with the project.
 This rating is derived from OTACE which collects the client satisfaction rating.
 According to the rating, emoji's will appear similar to team spirit.
 
 ### Code quality
+<img width="793" alt="CodeQuality" src="https://user-images.githubusercontent.com/74342449/173516114-b9c74f0c-74ae-4246-9030-d2cb99c81761.PNG">
+
+***
+
+
 Code quality is a metric that can be used to classify code as good or bad. 
 Code Quality has been taken from [SonarQube](https://www.sonarqube.org/) (An open-source platform developed by Sonar Source for continuous inspection of code quality. 
 Sonar does static code analysis, which provides a detailed report of bugs, code smells, vulnerabilities, code duplications).
@@ -32,6 +42,11 @@ In Code quality, it shows 4 quantities which are -
 * Quality Gate: State of the Quality Gate associated to your Project. Possible values are : ERROR, OK. 
 
 ### Burndown
+<img width="791" alt="Burndown" src="https://user-images.githubusercontent.com/74342449/173516069-03d0bdc0-8fda-4148-8091-e50430825528.PNG">
+
+***
+
+
 It is an information about both the work they have completed on a project and the work that is yet to be done within a given time period.
 Burndown details are taken from sprint details of a team from [JIRA](https://e-3d-jira2.capgemini.com/).
 Details showed in burndown are mentioned below -
@@ -46,6 +61,11 @@ Details showed in burndown are mentioned below -
 * Updated Date: It shows the last updated date of the sprint.
 
 ### Velocity
+
+<img width="788" alt="Velocity" src="https://user-images.githubusercontent.com/74342449/173515980-7d2e956a-b991-4f09-be15-2554e56bac1f.PNG">
+
+***
+
 Velocity is a simple calculation measuring units of work completed in a given timeframe.
 Velocity taken from sprint details of a team from [JIRA](https://e-3d-jira2.capgemini.com/).
 
