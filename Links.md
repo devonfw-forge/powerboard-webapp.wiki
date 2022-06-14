@@ -1,6 +1,7 @@
 ## Links
 
-<img width="950" alt="Links" src="https://user-images.githubusercontent.com/74342449/173335795-9d251881-144d-468e-ba5f-92655cc451ee.PNG">
+<img width="954" alt="LinksEdited" src="https://user-images.githubusercontent.com/74342449/173516817-2ee4e483-8d44-4359-91fc-db3661932811.png">
+
 
 ***
 
