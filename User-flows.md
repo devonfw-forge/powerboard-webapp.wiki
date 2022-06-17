@@ -27,7 +27,7 @@
 
 
 ## Home to team configuration flow for team admin
-<img width="500" alt="HometoTeamConfigurationTeamAdmin flow" src="https://user-images.githubusercontent.com/74342449/174245479-dd37d09c-363e-4128-9e98-c42545de729e.PNG">
+<img width="600" alt="HometoTeamConfigurationTeamAdmin flow" src="https://user-images.githubusercontent.com/74342449/174245479-dd37d09c-363e-4128-9e98-c42545de729e.PNG">
 
 ***
 
