@@ -1,6 +1,6 @@
 Welcome to the powerboard-webapp wiki!
 
-1)  **Introduction to Powerboard**<br/>
+1)  **Introduction**<br/>
 https://github.com/devonfw-forge/powerboard-webapp/wiki/Introduction-to-Powerboard
 
 2)  **Site map**<br/>
