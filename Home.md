@@ -1,9 +1,5 @@
 Welcome to the powerboard-webapp wiki!
 
-Following are the links to Powerboard application screens:
-
-
-
 1)  **Introduction to Powerboard**<br/>
 https://github.com/devonfw-forge/powerboard-webapp/wiki/Introduction-to-Powerboard
 
