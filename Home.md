@@ -1,39 +1,39 @@
 Welcome to the powerboard-webapp wiki!
 
-1)  **Introduction**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Introduction-to-Powerboard
-
-2)  **Site map**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Site-map
-
-3)  **User flows**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/User-flows
+1)  **[Introduction to Powerboard](https://github.com/devonfw-forge/powerboard-webapp/wiki/Introduction-to-Powerboard)**<br/>
 
 
-4)  **Login**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Login
+2)  **[Site map](https://github.com/devonfw-forge/powerboard-webapp/wiki/Site-map)**<br/>
 
-5)  **Reset password**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Reset-password
 
-6)  **Home page**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Home-page
+3)  **[User flow](https://github.com/devonfw-forge/powerboard-webapp/wiki/User-flows)**<br/>
 
-7)  **Dashboard**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Dashboard
 
-8)  **Multimedia**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Multimedia
 
-9)  **Links**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Links
+4)  **[Login](https://github.com/devonfw-forge/powerboard-webapp/wiki/Login)**<br/>
 
-10)  **Slideshow**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Slideshow
 
-11)  **Add/Remove team configuration**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Add-or-remove-team-configuration
+5)  **[Reset password](https://github.com/devonfw-forge/powerboard-webapp/wiki/Reset-password)**<br/>
 
-12)  **Team Configuration**<br/>
-https://github.com/devonfw-forge/powerboard-webapp/wiki/Team-configuration
+
+6)  **[Home page](https://github.com/devonfw-forge/powerboard-webapp/wiki/Home-page)**<br/>
+
+
+7)  **[Dashboard](https://github.com/devonfw-forge/powerboard-webapp/wiki/Dashboard)**<br/>
+
+
+8)  **[Multimedia](https://github.com/devonfw-forge/powerboard-webapp/wiki/Multimedia)**<br/>
+
+
+9)  **[Links](https://github.com/devonfw-forge/powerboard-webapp/wiki/Links)**<br/>
+
+
+10)  **[Slideshow](https://github.com/devonfw-forge/powerboard-webapp/wiki/Slideshow)**<br/>
+
+
+11)  **[Add or remove team configuration](https://github.com/devonfw-forge/powerboard-webapp/wiki/Add-or-remove-team-configuration)**<br/>
+
+
+12)  **[Team configuration](https://github.com/devonfw-forge/powerboard-webapp/wiki/Team-configuration)**<br/>
+
 
