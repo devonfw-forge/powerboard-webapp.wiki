@@ -1,4 +1,4 @@
-## Powerboard technical documentation
+## Business API documentation
 
 ## C4 architecture
 The hierarchy of these diagrams allows us to understand the software architecture at the level of detail we need.<br/>
