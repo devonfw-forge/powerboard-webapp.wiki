@@ -37,3 +37,6 @@ Welcome to the powerboard-webapp wiki!
 12)  **[Team configuration](https://github.com/devonfw-forge/powerboard-webapp/wiki/Team-configuration)**<br/>
 
 
+13)  **[Technical documentation for Powerboard application](https://github.com/devonfw-forge/powerboard-webapp/wiki/Technical-documentation-for-Powerboard-application)**<br/>
+
+
