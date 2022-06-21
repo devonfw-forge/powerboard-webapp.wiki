@@ -3,4 +3,4 @@
 
 1)[Business API documentation](https://github.com/devonfw-forge/powerboard-webapp/wiki/Business-API-documentation)<br/>
 2)[Powerboard web app documentation](https://github.com/devonfw-forge/powerboard-webapp/wiki/Powerboard-web-app-documentation)<br/>
-3)
+3)[Database architecture](https://github.com/devonfw-forge/powerboard-webapp/wiki/Database-architecture)
