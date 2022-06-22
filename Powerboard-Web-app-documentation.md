@@ -1,7 +1,6 @@
 ## Powerboard web app documentation<br/>
-Powerboard web app technical documentation
 
-We have used angular 11 to build our powerboard web application
+ Powerboard web app is built using devon4ng
 
 The web application is structured by creating following modules
 There are four main modules other than app module in the structure:
