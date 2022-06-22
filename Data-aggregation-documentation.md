@@ -1,6 +1,16 @@
 ## Data aggregation documentation<br/>
 
-Below is the architecture for the data aggregation service
+Data aggregation service is divided into 2 components
+* Data processing component
+* Data ingestion component
+
+
+Below is the architecture for the data aggregation service<br/>
+In this level we further zoom in to each component to show how it is implemented as code.
+
+
+* Data processing component<br/>
+The data processing service takes data from data aggregator service and data upload service, processes the data and sends it to the ingestion service.<br/>
 
 <img width="654" alt="DataProcessing" src="https://user-images.githubusercontent.com/74342449/174954083-62d6f57a-1c39-4b6b-95b1-828525f674c4.PNG">
 
