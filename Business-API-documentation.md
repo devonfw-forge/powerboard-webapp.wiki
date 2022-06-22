@@ -18,3 +18,17 @@ Below is the container diagram that zooms into the powerboard system and shows d
 
 
 
+## Business API Structure
+
+We have used Nest(7.5.1) in Node(14.14.6) to build our Business API.
+Business API is structured by creating following modules other than app module.
+Each module follows below structure except shared module.
+* Controller
+* Model
+> DTO
+> Entities
+* Services
+
+### Ad Center
+
+
