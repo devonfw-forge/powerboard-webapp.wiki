@@ -1,8 +1,6 @@
 ## Powerboard web app documentation<br/>
 
- Powerboard web app is built using devon4ng
-
-The web application is structured by creating following modules
+Using the devon4ng approach for the Powerboard project, the structure of Angular project is as follows<br/>
 There are four main modules other than app module in the structure:
 
 ## Auth module
