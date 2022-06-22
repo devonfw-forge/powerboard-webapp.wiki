@@ -6,12 +6,12 @@ We have used angular 11 to build our powerboard web application
 The web application is structured by creating following modules
 There are four main modules other than app module in the structure:
 
-## Auth Module:
-It consists of:
+## Auth Module
+It consists of
 * auth component
 * Reset password component
 	
-## Teams Module:
+## Teams Module
 It consists of 
 * Dashboard component
 * link component
@@ -19,8 +19,8 @@ It consists of
 * project display component
 * slideshow component
 
-## Config Module:
-It consists of:
+## Config Module
+It consists of
 * config component 
 * setup component
 * team component
