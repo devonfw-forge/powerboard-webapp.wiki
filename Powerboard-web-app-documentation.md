@@ -8,26 +8,26 @@ There are four main modules other than app module in the structure:
 
 ## Auth Module
 It consists of
-* auth component
+* Auth component
 * Reset password component
 	
 ## Teams Module
 It consists of 
 * Dashboard component
-* link component
-* multimedia component
-* project display component
-* slideshow component
+* Link component
+* Multimedia component
+* Project display component
+* Slideshow component
 
 ## Config Module
 It consists of
-* config component 
-* setup component
-* team component
+* Config component 
+* Setup component
+* Team component
 
 ## Shared Module
 
- Shared Module consists of a set of commonly used pieces into one module and export them to any module
+ Shared Module consists of a set of commonly used pieces such as pipes, general services into one module and export them to any module
  that imports the Shared Module. 
 
 
