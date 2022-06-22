@@ -22,7 +22,7 @@ It consists of following components:
 * Slideshow component
 
 ## Config Module
-This module is responsible for configuration of team, user.<br/>
+This module is responsible for configuration of team and user.<br/>
 It consists of following components:
 * Config component 
 * Setup component
