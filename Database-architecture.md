@@ -3,7 +3,8 @@
 PostgreSQL is a powerful, open source object-relational database.
 
 Below is the Entity Relationship diagram for Powerboard.<br/>
-<img width="784" alt="class_diagram" src="https://user-images.githubusercontent.com/74342643/175273869-bd2416bd-af0d-4614-93ce-d41e92a0c77b.png">
+
+<img width="1019" alt="final_class_diagram" src="https://user-images.githubusercontent.com/74342643/175393365-14213153-e248-462e-9847-1f5307ce81a1.png">
 
 ## Tables
 
