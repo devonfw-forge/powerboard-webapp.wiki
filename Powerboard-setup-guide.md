@@ -51,7 +51,7 @@ To setup the database we need to perform the following steps:<br/>
 ***
 
 
-**2.** Build Powerboard backend
+**3.** Build Powerboard backend
  * Go to the My-Projects folder(created at install step) and open vscode-main.bat as shown below
 
 <img width="509" alt="Openvscode" src="https://user-images.githubusercontent.com/74342449/175250636-dc0c25bf-6020-4c7b-92b1-29a279cc3307.PNG">
@@ -80,7 +80,7 @@ After executing the above steps we se the below screen<br/>
 
 ***
 
-3. Build Powerboard frontend<br/>
+**4.** Build Powerboard frontend<br/>
 
 * Go to the My-Projects folder(created at install step) and open vscode-main.bat as shown below
 
