@@ -68,6 +68,13 @@ After executing the above steps we se the below screen<br/>
 * Execute the below commands to build and run the application<br/>
     * **npm install**
     * **ng serve**
+* On successfully executing the above commands we see the below screen<br/>
+
+<img width="638" alt="frontEndExecuted" src="https://user-images.githubusercontent.com/74342449/175275747-e0bddecb-98e6-4ee0-a52d-a776ce12340b.PNG">
+
+***
+
+
 
    
 
