@@ -11,16 +11,16 @@ To build application on local execute below commands:
   Once IDE setup is done. Clone Powerboard application in workspace:
 * To clone the Powerboard web app visit [Powerboard Web app](https://github.com/devonfw-forge/powerboard-webapp/tree/develop-0.0.1)
 
-**git clone -b develop-0.0.1 https://github.com/devonfw-forge/powerboard-webapp.git**
+ git clone -b develop-0.0.1 https://github.com/devonfw-forge/powerboard-webapp.git
 
 * To clone Powerboard business API visit [Poweboard business API](https://github.com/devonfw-forge/powerboard-business-api/tree/develop-0.0.1)<br/>
 
-**git clone -b develop-0.0.1 https://github.com/devonfw-forge/powerboard-business-api.git**
+  git clone -b develop-0.0.1 https://github.com/devonfw-forge/powerboard-business-api.git
 
 
 * To clone Powerboard data aggregation service visit [Data aggregation service](https://github.com/devonfw-forge/powerboard-data-aggregation-service/tree/develop-0.0.1)<br/>
 
-**git clone -b develop-0.0.1 https://github.com/devonfw-forge/powerboard-data-aggregation-service.git**
+  git clone -b develop-0.0.1 https://github.com/devonfw-forge/powerboard-data-aggregation-service.git
 
 
 **2.** Database setup<br/>
