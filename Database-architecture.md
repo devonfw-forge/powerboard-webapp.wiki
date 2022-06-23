@@ -125,6 +125,18 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 | `team_id` | string | stores id of a team |
 
 
+### Scheduler Config
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `name` | string | stores name of third party service |
+| `url` | string | stores url path of third party service |
+| `start_date` | string | stores timestamp of start time of third party service |
+| `is_active` | string | Boolean to define this third party service is active or not |
+| `aggregation_frequency` | string | stores value which indicates frequency of call  |
+| `team_id` | string | stores id of a team |
+
+
 
 
 
