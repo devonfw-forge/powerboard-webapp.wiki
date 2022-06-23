@@ -15,3 +15,33 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 | `password` | string | stores encrypted password |
 | `email` | string | stores email of a user |
 
+### AD Center
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `name` | string | stores name of a ADCenter |
+
+### Team Status
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `status_name` | string | stores name of a status |
+| `status_description` | string | stores description of a status |
+
+
+
+### Team
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `name` | string | stores name of a team |
+| `team_code` | string | stores unique team key |
+| `project_key` | string | stores unique project identification key |
+| `logo` | string | stores logo path of a team |
+| `status_update` | string | it defines whether status is updated or needs to update |
+| `ad_center_id` | string | stores id of AD Center |
+| `team-status_id` | string | stores id of team status  |
+| `is_team_configured` | string | it tells that team is configured or not |
+
+
+
