@@ -138,6 +138,99 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 
 
+### Visibility
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `daily_meeting` | string | stores name of a link ====== |
+| `team_link` | string | stores url of a link=========== |
+| `images` | string | stores id of link category============ |
+| `videos` | string | stores id of a team================ |
+| `visibility_team_id` | string | stores id of a team |
+
+
+### Files
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `file_name` | string | stores name of file |
+| `multimedia_album` | string | stores id of multimedia album |
+
+### Multimedia
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `album_name` | string | stores name of a album |
+| `file_name` | string | stores name of a file |
+| `in_slideshow` | string | identifies whether the album is added to slideshow or not |
+| `multimedia_team_id` | string | stores id of a team |
+
+
+### Sprint Status
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `status` | string | stores status of a sprint |
+
+
+### Sprint Work Unit
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `work_unit` | string | stores work_unit of a sprint |
+
+
+### Sprint
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `sprint_number` | string | stores unique identification number of a sprint |
+| `start_date` | string | stores timestamp of start date of a sprint |
+| `end_date` | string | stores timestamp of end date of a sprint |
+| `status` | string | helps to identify the sprint is running or completed |
+| `team_id` | string | stores work_unit of a sprint |
+| `work_unit` | string | stores if of a sprint work unit |
+
+
+### Client status
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `client_rating` | string | stores value of client satisfaction |
+| `sprint_id` | string | stores id of sprint |
+
+### Team Spirit
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `team_spirit_rating` | string | stores value of team spirit |
+| `sprint_id` | string | stores id of sprint |
+
+
+### Sprint Snapshot
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `date_time` | string | stores timestamp of sprint details generation |
+| `sprint_id` | string | stores id of sprint |
+
+### Sprint Metric
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `name` | string | stores name of sprint metric |
+
+
+### Sprint Snapshot Metric
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `value` | string | stores number of sprint snapshot metric value |
+| `snapshot_id` | string | stores id of sprint snapshot |
+| `metric_id` | string | stores id of sprint metric |
+
+
+
 
 
 
