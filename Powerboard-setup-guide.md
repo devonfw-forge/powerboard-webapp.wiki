@@ -57,7 +57,7 @@ After executing the above steps we se the below screen<br/>
 
 ***
 
-3. Build Powerboard frontend,br/>
+3. Build Powerboard frontend<br/>
 
 * Go to the My-Projects folder(created at install step) and open vscode-main.bat as shown below
 
