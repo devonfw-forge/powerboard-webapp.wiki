@@ -9,6 +9,8 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 ### User
 
+It has One To Many (user -> user_team.user) relationship with User Team table.
+
 | Column Name | Type | Description |
 | --- | --- | --- |
 | `username` | string | stores name of a user |
@@ -32,16 +34,19 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 ### Team
 
+Team has Many To One relationship with AdCenter and Team Status.
+It has One To Many relationship with UserTeam (team -> UserTeam.team).
+
 | Column Name | Type | Description |
 | --- | --- | --- |
 | `name` | string | stores name of a team |
 | `team_code` | string | stores unique team key |
 | `project_key` | string | stores unique project identification key |
 | `logo` | string | stores logo path of a team |
-| `status_update` | string | it defines whether status is updated or needs to update |
+| `status_update` | boolean | it defines whether status is updated or needs to update |
 | `ad_center_id` | string | stores id of AD Center |
 | `team-status_id` | string | stores id of team status  |
-| `is_team_configured` | string | it tells that team is configured or not |
+| `is_team_configured` | boolean | it tells that team is configured or not |
 
 
 ### Privileges
@@ -52,6 +57,8 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 | `privilege_description` | string | stores description of a privilege |
 
 ### User Role
+
+It has Many To Many relationship with User Role Privilege.
 
 | Column Name | Type | Description |
 | --- | --- | --- |
@@ -71,12 +78,14 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 | Column Name | Type | Description |
 | --- | --- | --- |
 | `user_id` | string | stores id of user |
-| `is_password_changed` | string | Boolean to define whether the user changed password or not |
+| `is_password_changed` | boolean | Boolean to define whether the user changed password or not |
 | `last_checked_project` | string | stores id of last checked-in team with respect to user |
 
 
 
 ### User Team
+
+It has Many To One relationships with User, Team and User Role.
 
 | Column Name | Type | Description |
 | --- | --- | --- |
@@ -86,6 +95,8 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 
 ### Team Spirit Median
+
+It has Many To One relation with Team.
 
 | Column Name | Type | Description |
 | --- | --- | --- |
@@ -105,6 +116,8 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 ### Team Links
 
+It has Many To One relation with team and links category.
+
 | Column Name | Type | Description |
 | --- | --- | --- |
 | `link_name` | string | stores name of a link |
@@ -114,6 +127,8 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 
 ### Code Quality Snapshot
+
+It has Many To One relation with Team.
 
 | Column Name | Type | Description |
 | --- | --- | --- |
@@ -126,6 +141,8 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 
 ### Scheduler Config
+
+It has Many To One relation with Team.
 
 | Column Name | Type | Description |
 | --- | --- | --- |
@@ -140,6 +157,8 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 ### Visibility
 
+It has One To One relation with Team.
+
 | Column Name | Type | Description |
 | --- | --- | --- |
 | `daily_meeting` | string | stores name of a link ====== |
@@ -151,12 +170,17 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 ### Files
 
+It has Many To One relation with Multimedia.
+
 | Column Name | Type | Description |
 | --- | --- | --- |
 | `file_name` | string | stores name of file |
 | `multimedia_album` | string | stores id of multimedia album |
 
 ### Multimedia
+
+it has One To Many relation with Files and Many To One relation with Team.
+
 
 | Column Name | Type | Description |
 | --- | --- | --- |
@@ -182,6 +206,8 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 ### Sprint
 
+It has Many To One relation with Sprint Status, Sprint Work Unit and Team.
+
 | Column Name | Type | Description |
 | --- | --- | --- |
 | `sprint_number` | string | stores unique identification number of a sprint |
@@ -194,12 +220,16 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 ### Client status
 
+It has One To One relation with Sprint.
+
 | Column Name | Type | Description |
 | --- | --- | --- |
 | `client_rating` | string | stores value of client satisfaction |
 | `sprint_id` | string | stores id of sprint |
 
 ### Team Spirit
+
+It has One To One relation with Sprint.
 
 | Column Name | Type | Description |
 | --- | --- | --- |
@@ -208,6 +238,8 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 
 ### Sprint Snapshot
+
+It has Many To One relation with Sprint.
 
 | Column Name | Type | Description |
 | --- | --- | --- |
@@ -222,6 +254,8 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 
 
 ### Sprint Snapshot Metric
+
+It has Many To One relation with Sprint Snapshot and Sprint Mentric.
 
 | Column Name | Type | Description |
 | --- | --- | --- |
