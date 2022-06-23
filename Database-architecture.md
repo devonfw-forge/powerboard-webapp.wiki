@@ -44,4 +44,92 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 | `is_team_configured` | string | it tells that team is configured or not |
 
 
+### Privileges
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `privilege_name` | string | stores name of a privilege |
+| `privilege_description` | string | stores description of a privilege |
+
+### User Role
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `role_name` | string | stores name of a role |
+| `role_description` | string | stores description of a role |
+
+### User Role Privilege
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `role_id` | string | stores id of a user role |
+| `privilege_id` | string | stores id of a user privilege |
+
+
+### User Session
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `user_id` | string | stores id of user |
+| `is_password_changed` | string | Boolean to define whether the user changed password or not |
+| `last_checked_project` | string | stores id of last checked-in team with respect to user |
+
+
+
+### User Team
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `user_id` | string | stores id of a user |
+| `team_id` | string | stores id of a team |
+| `user_role_id` | string | stores id of a user role |
+
+
+### Team Spirit Median
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `survey_median` | string | ================================== |
+| `start_date` | string | stores timestamp of start date of a team spirit survey |
+| `end_date` | string | stores timestamp of end date of a team spirit survey |
+| `survey_code` | string | stores unique identification of team spirit survey |
+| `team_name` | string | stores name of a team |
+
+
+### Links Category
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `title` | string | stores title of a link category |
+
+
+### Team Links
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `link_name` | string | stores name of a link |
+| `link` | string | stores url of a link |
+| `link_title` | string | stores id of link category |
+| `team_id` | string | stores id of a team |
+
+
+### Code Quality Snapshot
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `bugs` | string | stores number of bugs |
+| `code_smell` | string | stores value of total code smells |
+| `code_coverage` | string | stores percentage of code tested |
+| `status` | string | stores status of code quality |
+| `snapshot_time` | string | stores timestamp of report created for code quality  |
+| `team_id` | string | stores id of a team |
+
+
+
+
+
+
+
+
+
 
