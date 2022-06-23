@@ -26,7 +26,30 @@ To build application on local execute below commands:
 <img width="564" alt="cloneAggregationService" src="https://user-images.githubusercontent.com/74342449/175247358-08db69bb-5aa2-47c0-86f9-cae6707ed4b3.PNG"><br/>
 
 ***
-**2.** Cre
+**2.** Database setup<br/>
+
+To setup the database we need to perform the following steps:<br/>
+  * Install [PostgreSQL](https://www.postgresql.org/)<br/>
+  * Search for PgAdmin and open it, on opening we see the below screen<br/>
+
+<img width="752" alt="PGAdmin" src="https://user-images.githubusercontent.com/74342449/175282407-48a0e79f-039d-4897-9706-ea6e0aebbe5d.PNG"><br/>
+<br/>
+
+***
+
+  * Expand the left menu servers -> PostgreSQL13 -> Databases
+  * Right click on databases -> create -> Database as shown below<br/>
+
+<img width="857" alt="CreateDb" src="https://user-images.githubusercontent.com/74342449/175283502-01848a6a-d5ca-4ec4-9dd0-d1339344d125.PNG">
+<br/>
+
+***
+  * Create database by entering database name and click on save
+
+<img width="474" alt="CreateDBName" src="https://user-images.githubusercontent.com/74342449/175284401-75e9de34-02de-4d84-bff0-e349e05e124f.PNG"><br/>
+
+***
+
 
 **2.** Build Powerboard backend
  * Go to the My-Projects folder(created at install step) and open vscode-main.bat as shown below
