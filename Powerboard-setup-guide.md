@@ -37,7 +37,7 @@ To build application on local execute below commands:
 * Go to file and open the backend cloned project into the vs code
 * Create **.env** file inside the src folder
 * Add DB configuration in the .env file
-    The following details should be present in the .env file
+    The following details should be present in the .env file<br/>
           DB_PASSWORD= "enter your DB password"<br/>
           DB_HOST="localhost"<br/>
           DB_DATABASE="enter your database name"<br/>
