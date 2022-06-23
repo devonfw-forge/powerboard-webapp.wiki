@@ -8,3 +8,10 @@ Below is the Entity Relationship diagram for Powerboard.<br/>
 ## Tables
 
 ### User
+
+| Column Name | Type | Description |
+| --- | --- | --- |
+| `username` | string | stores name of a user |
+| `password` | string | stores encrypted password |
+| `email` | string | stores email of a user |
+
