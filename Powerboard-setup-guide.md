@@ -11,7 +11,8 @@ To build application on local execute below commands:
   Once IDE setup is done. Clone Powerboard application in workspace:
 * To clone the Powerboard web app visit [Powerboard Web app](https://github.com/devonfw-forge/powerboard-webapp/tree/develop-0.0.1)
 
-<img width="456" alt="cloneFrontwebapp" src="https://user-images.githubusercontent.com/74342449/175245567-4d338264-1b6c-4d68-8f2a-f9d9452e205f.PNG"><br/>
+<img width="469" alt="FrontEndClone" src="https://user-images.githubusercontent.com/74342449/175265224-388a785c-0296-41b1-ac66-919d0f1f8362.PNG"><br/>
+
 
 ***
 
@@ -34,7 +35,27 @@ To build application on local execute below commands:
 
 ***
 * Go to file and open the backend cloned project into the vs code
+* Create **.env** file inside the src folder
+* Add DB configuration in the .env file
+    The following details should be present in the .env file
+          DB_PASSWORD= "enter your DB password"<br/>
+          DB_HOST="localhost"<br/>
+          DB_DATABASE="enter your database name"<br/>
+          DB_PORT=5432<br/>
+          DB_USERNAME="postgres"<br/>
 
+* Execute the following commands to install all modules and build the application<br/>
+        **npm install**<br/>
+        **yarn build**<br/>
+* To run the nest application execute the below command<br/>
+        **yarn start:dev**
+    
+After executing the above steps we se the below screen<br/>
+
+
+<img width="730" alt="Applicationstarted" src="https://user-images.githubusercontent.com/74342449/175269675-316105bf-d075-45ad-abfd-3e95b6cf80b8.PNG">
+
+***
 
 
 
