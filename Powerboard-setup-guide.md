@@ -80,7 +80,31 @@ After executing the above steps we se the below screen<br/>
 
 ***
 
-**4.** Build Powerboard frontend<br/>
+**4.** Build data aggregation service<br/>
+
+* Go to the My-Projects folder(created at install step) and open vscode-main.bat as shown below
+
+<img width="509" alt="Openvscode" src="https://user-images.githubusercontent.com/74342449/175250636-dc0c25bf-6020-4c7b-92b1-29a279cc3307.PNG">
+
+***
+* Go to file and open the data aggregation cloned project into the vs code
+* Create **.env** file inside the src folder
+* Add DB configuration in the .env file
+    The following details should be present in the .env file<br/>
+          DB_PASSWORD= "enter your DB password"<br/>
+          DB_HOST="localhost"<br/>
+          DB_DATABASE="enter your database name"<br/>
+          DB_PORT=5432<br/>
+          DB_USERNAME="postgres"<br/>
+
+* Execute the following commands to install all modules and build the application<br/>
+        **npm install**<br/>
+        **yarn build**<br/>
+* To run the nest application execute the below command<br/>
+        **yarn start:dev**
+
+
+**5.** Build Powerboard frontend<br/>
 
 * Go to the My-Projects folder(created at install step) and open vscode-main.bat as shown below
 
@@ -96,7 +120,7 @@ After executing the above steps we se the below screen<br/>
 <img width="638" alt="frontEndExecuted" src="https://user-images.githubusercontent.com/74342449/175275747-e0bddecb-98e6-4ee0-a52d-a776ce12340b.PNG">
 
 ***
-
+* Localhost:4200 is default port where angular application starts in case the port is changed, change it in respective property as well.<br/>
 
 
    
