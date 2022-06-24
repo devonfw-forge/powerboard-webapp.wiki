@@ -69,7 +69,7 @@ To setup the database we need to perform the following steps:<br/>
         **npm install**<br/>
         **yarn build**<br/>
 * To run the nest application execute the below command<br/>
-        **yarn start:dev**
+     **yarn start:dev**
     
 After executing the above steps we se the below screen<br/>
 
@@ -79,7 +79,7 @@ After executing the above steps we se the below screen<br/>
 ***
 
 * To run test cases execute the below command<br/>
-  ** yarn test:dev**
+ **yarn test:dev**
 
 **4.** Build data aggregation service<br/>
 
@@ -104,7 +104,7 @@ After executing the above steps we se the below screen<br/>
         **yarn start:dev**
 
 * To run test cases execute the below command<br/>
-  ** yarn test:dev**
+ **yarn test:dev**
 
 **5.** Build Powerboard frontend<br/>
 
