@@ -127,6 +127,38 @@ After executing the above steps we se the below screen<br/>
 * Localhost:4200 is default port where angular application starts in case the port is changed, change it in respective property as well.<br/>
 
 
+* To check sonar reports follow the following steps:
+   * Install [SonarQube](https://www.sonarqube.org/downloads/)
+   * Extract sonarQube zip file in a folder
+   * Get into sonarqube -> bin -> windows-x86 -> click on StartSonar.bat<br/>
+     once sonar is up you can see the below screen<br/>
+  
+<img width="659" alt="SsonarUP" src="https://user-images.githubusercontent.com/74342449/175503721-62286b4c-fe8e-4730-9c5a-3402126dd1e2.PNG">
+
+***
+
+   * Create a new file at the root level named "sonar-project.properties.ts"<br/>
+   * Add the following properties to the file:<br/>
+       sonar.host.url=http://localhost:9000<br/>
+       sonar.login= enter username<br/>
+       sonar.password= enter password<br/>
+       sonar.projectKey=test-app<br/>
+       sonar.projectName=test-app<br/>
+       sonar.projectVersion=1.0<br/>
+       sonar.sourceEncoding=UTF-8<br/>
+       sonar.sources=src<br/>
+       sonar.exclusions=**/node_modules/**<br/>
+       sonar.exclusions=**/src/config/model/**<br/>
+       sonar.tests=src<br/>
+       sonar.test.inclusions=**/*.spec.ts<br/>
+       sonar.typescript.lcov.reportPaths=coverage/lcov.info<br/>
+
+* Execute the below command to run sonar
+  *  **npm run sonar**
+we see the below terminal once the above command runs successfully
+
+
+
    
 
 
