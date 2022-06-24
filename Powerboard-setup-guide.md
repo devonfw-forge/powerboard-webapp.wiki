@@ -154,12 +154,11 @@ After executing the above steps we se the below screen<br/>
        sonar.typescript.lcov.reportPaths=coverage/lcov.info<br/>
 
 * Execute the below command to run sonar
-  *  **npm run sonar**
-we see the below terminal once the above command runs successfully
+  *  **npm run sonar**<br/>
+we see the below terminal once the above command runs successfully<br/>
 
+<img width="722" alt="sonarRun" src="https://user-images.githubusercontent.com/74342449/175510290-4210219c-5ce8-415d-b598-160fa7f9a9ea.PNG">
 
-
-   
 
 
 
