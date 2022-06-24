@@ -78,8 +78,8 @@ After executing the above steps we se the below screen<br/>
 
 ***
 
-* To run test cases execute the below command
-   yarn test:dev
+* To run test cases execute the below command<br/>
+  ** yarn test:dev**
 
 **4.** Build data aggregation service<br/>
 
@@ -103,6 +103,8 @@ After executing the above steps we se the below screen<br/>
 * To run the nest application execute the below command<br/>
         **yarn start:dev**
 
+* To run test cases execute the below command<br/>
+  ** yarn test:dev**
 
 **5.** Build Powerboard frontend<br/>
 
@@ -120,6 +122,8 @@ After executing the above steps we se the below screen<br/>
 <img width="638" alt="frontEndExecuted" src="https://user-images.githubusercontent.com/74342449/175275747-e0bddecb-98e6-4ee0-a52d-a776ce12340b.PNG">
 
 ***
+* To run test cases execute the below command<br/>
+  **ng test**<br/>
 * Localhost:4200 is default port where angular application starts in case the port is changed, change it in respective property as well.<br/>
 
 
