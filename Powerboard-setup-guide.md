@@ -78,6 +78,9 @@ After executing the above steps we se the below screen<br/>
 
 ***
 
+* To run test cases execute the below command
+   yarn test:dev
+
 **4.** Build data aggregation service<br/>
 
 * Go to the My-Projects folder(created at install step) and open vscode-main.bat as shown below
@@ -89,11 +92,10 @@ After executing the above steps we se the below screen<br/>
 * Create **.env** file inside the src folder
 * Add DB configuration in the .env file
     The following details should be present in the .env file<br/>
-          DB_PASSWORD= "enter your DB password"<br/>
-          DB_HOST="localhost"<br/>
-          DB_DATABASE="enter your database name"<br/>
-          DB_PORT=5432<br/>
-          DB_USERNAME="postgres"<br/>
+         TYPEORM_USERNAME = postgres<br/>
+         TYPEORM_PASSWORD = your password here<br/>
+         TYPEORM_DATABASE = database name<br/>
+         TYPEORM_PORT = 5432
 
 * Execute the following commands to install all modules and build the application<br/>
         **npm install**<br/>
