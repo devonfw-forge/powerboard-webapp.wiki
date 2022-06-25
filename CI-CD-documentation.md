@@ -1,3 +1,24 @@
 ## CI/CD documentation
 <br/>
-CI/CD can be pictured as a pipeline, where new code is submitted on one end, tested over a series of stages (source, build, test, staging, and production), and then published as production-ready code.
+CI/CD can be pictured as a pipeline, where new code is submitted on one end, tested over a series of stages (source, build, test, staging, and production), and then published as production-ready code.<br/>
+<br/>
+Once logged in the user is now on the AWS management console.<br/>
+
+Search for "Code Pipeline"<br/>
+<br/>
+A pipeline is a workflow construct that describes how software changes go through a release process.<br/>
+Each pipeline is made up of a series of stages.<br/>
+
+There are 3 pipelines:
+
+* test-api : Powerboard business API pipeline<b/>
+* data-aggregator-service-first : Powerboard data aggregation service pipeline<br/>
+* test1-webapp : Powerboard web app pipeline<br/>
+
+
+**test1-webapp**
+There are 3 stages:<br/>
+
+**Build** 
+In this stage an action is defined and action provider is selected here as Github version 2.<br/>
+A connection is established with github.<br/>
