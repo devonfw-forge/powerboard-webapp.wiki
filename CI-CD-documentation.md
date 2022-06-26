@@ -19,6 +19,7 @@ There are 3 pipelines:
 **test1-webapp**
 There are 3 stages:<br/>
 
-**Build** 
+**Build** <br/>
 In this stage an action is defined and action provider is selected here as Github version 2.<br/>
-A connection is established with github.<br/>
+A connection is established with GitHub.<br/>
+Next choose repository in GitHub account and then choose a branch<br/>
