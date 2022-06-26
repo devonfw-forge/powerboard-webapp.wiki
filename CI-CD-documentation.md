@@ -19,7 +19,9 @@ There are 3 pipelines:
 **test1-webapp**
 There are 3 stages:<br/>
 
-**Build** <br/>
-In this stage an action is defined and action provider is selected here as Github version 2.<br/>
-A connection is established with GitHub.<br/>
-Next choose repository in GitHub account and then choose a branch<br/>
+**Source** <br/>
+* In this stage an action is defined and action provider is selected here as GitHub version 2.<br/>
+* A connection is established with GitHub.<br/>
+* Next choose repository in GitHub account and then choose a branch<br/>
+* Output artifact (any files to be built) from the previous step is ingested as an input artifact to the Build stage.
+* Choose a name for the output artifacts
