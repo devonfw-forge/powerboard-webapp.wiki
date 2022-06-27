@@ -58,7 +58,9 @@ In the webapp there are 3 stages as described below:<br/>
 
 
 <br/>
-**test-api**<br/>
+
+### test-api
+<br/>
 It consists of 2 stages as described below:
 
 **Source**<br/>
@@ -89,14 +91,11 @@ It consists of 2 stages as described below:
 
 <img width="540" alt="configure-service-ecs" src="https://user-images.githubusercontent.com/74342643/175868649-53007761-859f-4489-92e1-8c51889e1155.png">
 <br/>
+<br/>
  
 * Used fargate as the launch type. Fargate is a better option for high performance. <br/>
-**Task** <br/>
-This is a running container with the settings defined in the Task Definition. It can be thought of as an “instance” of a Task Definition. <br/>
-**Service** <br/>
- Defines long running tasks of the same Task Definition. This can be 1 running container or multiple running containers all using the same Task Definition.<br/>
-If your application is a long compute job and/or requires more than 3GB of memory, use Fargate.<br/>
-If you need higher performance, Fargate is probably the better option. <br/>
+* **Task** : This is a running container with the settings defined in the Task Definition. It can be thought of as an “instance” of a Task Definition. <br/>
+* **Service** : Defines long running tasks of the same Task Definition. This can be 1 running container or multiple running containers all using the same Task Definition.<br/>
 
 
 
