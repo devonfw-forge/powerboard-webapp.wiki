@@ -75,7 +75,7 @@ It consists of 2 stages as described below:
 <br/>
 <img width="820" alt="MicrosoftTeams-image (40)" src="https://user-images.githubusercontent.com/74342449/175863707-075bfda7-071f-4c22-b6cf-11ba8da1c908.png">
 <br/>
-* Select the aciton provider as code build.<br/>
+* Select the action provider as code build.<br/>
 * Select input artifact as source artifact. <br/>
 * Select build type as single build.<br/>
 * Choose a name for output artifacts.<br/>
@@ -83,7 +83,12 @@ It consists of 2 stages as described below:
 
 * ECS<br/>
 <br/>
-* 
+* Cluster is a logical grouping of tasks or services.
+* Create a cluster named **test-api-cluster**
+* Configure service as below:
+<img width="540" alt="configure-service-ecs" src="https://user-images.githubusercontent.com/74342643/175868649-53007761-859f-4489-92e1-8c51889e1155.png">
+
+
 
 
 
