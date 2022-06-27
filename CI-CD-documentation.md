@@ -20,6 +20,10 @@ There are 3 pipelines:
 In the webapp there are 3 stages as described below:<br/>
 
 **Source** <br/>
+<img width="826" alt="MicrosoftTeams-image (41)" src="https://user-images.githubusercontent.com/74342449/175864400-bd359865-7cb8-4748-84a4-bea98eeedb9f.png">
+
+<br/>
+
 * In this stage an action is defined and action provider is selected here as GitHub version 2.<br/>
 * A connection is established with GitHub.<br/>
 * Next choose repository in GitHub account and then choose a branch<br/>
@@ -40,6 +44,8 @@ In the webapp there are 3 stages as described below:<br/>
 
 <br/>
 
+<br/>
+
 **Deploy**<br/>
 * Deployment stage contain a deployment action that deploys code to a compute service.
 * In Deploy provider, choose Amazon S3.
@@ -51,15 +57,26 @@ In the webapp there are 3 stages as described below:<br/>
 * Since the bucket is configured as a static web site, the website link is available at Bucket website endpoint in the properties tab of the S3 bucket.<br/>
 
 
-api-pipeline
+**test-api**<br/>
+It consists of 2 stages as described below:
 
-Source
-
+**Source**<br/>
 <img width="827" alt="MicrosoftTeams-image (39)" src="https://user-images.githubusercontent.com/74342449/175863462-43bea756-a2ac-4e30-9651-bde2a280201e.png">
 
-Build
+<br/>
+* In this stage an action is defined and action provider is selected here as GitHub version 2.<br/>
+* A connection is established with GitHub.<br/>
+* Next choose repository in GitHub account and then choose a branch<br/>
+* Output artifact (any files to be built) from the previous step is ingested as an input artifact to the Build stage.
 
+**Build**<br/>
 <img width="820" alt="MicrosoftTeams-image (40)" src="https://user-images.githubusercontent.com/74342449/175863707-075bfda7-071f-4c22-b6cf-11ba8da1c908.png">
+<br/>
+* Select the aciton provider as code build.<br/>
+* Select input artifact as source artifact. <br/>
+* Select build type as single build.<br/>
+* Choose a name for output artifacts.<br/>
+
 
 
 
