@@ -90,6 +90,7 @@ It consists of 2 stages as described below:
 
 <img width="540" alt="configure-service-ecs" src="https://user-images.githubusercontent.com/74342643/175868649-53007761-859f-4489-92e1-8c51889e1155.png">
 <br/>
+ 
 * Used fargate as the launch type. Fargate is a better option for high performance.
 
 
