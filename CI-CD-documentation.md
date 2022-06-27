@@ -83,9 +83,9 @@ It consists of 2 stages as described below:
 
 * ECS<br/>
 <br/>
-* Cluster is a logical grouping of tasks or services.
-* Create a cluster named **test-api-cluster**
-* Configure service as below:
+* Cluster is a logical grouping of tasks or services.<br/>
+* Create a cluster named **test-api-cluster**<br/>
+* Configure service as below:<br/>
 <img width="540" alt="configure-service-ecs" src="https://user-images.githubusercontent.com/74342643/175868649-53007761-859f-4489-92e1-8c51889e1155.png">
 
 
