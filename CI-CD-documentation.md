@@ -16,8 +16,8 @@ There are 3 pipelines:
 * test1-webapp : Powerboard web app pipeline<br/>
 
 
-**test1-webapp**
-There are 3 stages:<br/>
+**test1-webapp**<br/>
+In the webapp there are 3 stages as described below:<br/>
 
 **Source** <br/>
 * In this stage an action is defined and action provider is selected here as GitHub version 2.<br/>
@@ -34,6 +34,21 @@ There are 3 stages:<br/>
 * A buildspec is a collection of build commands and related settings, in YAML format, that CodeBuild uses to run a build.
 * You can include a buildspec as part of the source code or you can define a buildspec when you create a build project.
 * Define build spec inside CodeBuild -> Build projects -> test-webapp-build 
+
+<br/>
+
+**Deploy**<br/>
+* Deployment stage contain a deployment action that deploys code to a compute service.
+* In Deploy provider, choose Amazon S3.
+* For Static website hosting we use S3 bucket
+* In the S3 permissions tab, the bucket policy is written in JSON. Include the following permissions:
+    * access to the objects stored in the bucket<br/>
+    * allow CORS: defines a way for client web applications that are loaded in one domain to interact with resources in a different domain
+
+* Since the bucket is configured as a static web site, the website link is available at Bucket website endpoint in the properties tab of the S3 bucket.<br/>
+
+
+
 
 
 
