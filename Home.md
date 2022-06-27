@@ -41,4 +41,6 @@ Welcome to the powerboard-webapp wiki!
 
 14)  **[Powerboard setup guide](https://github.com/devonfw-forge/powerboard-webapp/wiki/Powerboard-setup-guide)**
 
+15)  **[CI-CD documentation](https://github.com/devonfw-forge/powerboard-webapp/wiki/CI-CD-documentation)**
+
 
