@@ -36,7 +36,7 @@ In the webapp there are 3 stages as described below:<br/>
 * AWS CodeBuild is a fully managed build service in the cloud. <br/>
 * CodeBuild compiles your source code, runs unit tests, and produces artifacts that are ready to deploy.<br/>
 * A buildspec is a collection of build commands and related settings, in YAML format, that CodeBuild uses to run a build.
-* You can include a buildspec as part of the source code or you can define a buildspec when you create a build project.
+* Include a buildspec as part of the source code define a buildspec when you create a build project.
 * Define build spec inside CodeBuild -> Build projects -> test-webapp-build as shown below
 
 <img width="551" alt="webappbuildspec" src="https://user-images.githubusercontent.com/74342449/175862997-a0f47021-4901-41d0-b618-4512ad739237.PNG">
@@ -81,11 +81,12 @@ It consists of 2 stages as described below:
 * Choose a name for output artifacts.<br/>
 
 
-* ECS<br/>
+ **ECS**<br/>
 <br/>
 * Cluster is a logical grouping of tasks or services.<br/>
 * Create a cluster named **test-api-cluster**<br/>
 * Configure service as below:<br/>
+
 <img width="540" alt="configure-service-ecs" src="https://user-images.githubusercontent.com/74342643/175868649-53007761-859f-4489-92e1-8c51889e1155.png">
 
 
