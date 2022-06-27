@@ -57,6 +57,7 @@ In the webapp there are 3 stages as described below:<br/>
 * Since the bucket is configured as a static web site, the website link is available at Bucket website endpoint in the properties tab of the S3 bucket.<br/>
 
 
+<br/>
 **test-api**<br/>
 It consists of 2 stages as described below:
 
@@ -88,6 +89,9 @@ It consists of 2 stages as described below:
 * Configure service as below:<br/>
 
 <img width="540" alt="configure-service-ecs" src="https://user-images.githubusercontent.com/74342643/175868649-53007761-859f-4489-92e1-8c51889e1155.png">
+<br/>
+* Used fargate as the launch type. Fargate is a better option for high performance.
+
 
 
 
