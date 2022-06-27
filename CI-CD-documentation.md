@@ -33,7 +33,10 @@ In the webapp there are 3 stages as described below:<br/>
 * CodeBuild compiles your source code, runs unit tests, and produces artifacts that are ready to deploy.<br/>
 * A buildspec is a collection of build commands and related settings, in YAML format, that CodeBuild uses to run a build.
 * You can include a buildspec as part of the source code or you can define a buildspec when you create a build project.
-* Define build spec inside CodeBuild -> Build projects -> test-webapp-build 
+* Define build spec inside CodeBuild -> Build projects -> test-webapp-build as shown below
+
+<img width="551" alt="webappbuildspec" src="https://user-images.githubusercontent.com/74342449/175862997-a0f47021-4901-41d0-b618-4512ad739237.PNG">
+
 
 <br/>
 
@@ -48,6 +51,15 @@ In the webapp there are 3 stages as described below:<br/>
 * Since the bucket is configured as a static web site, the website link is available at Bucket website endpoint in the properties tab of the S3 bucket.<br/>
 
 
+api-pipeline
+
+Source
+
+<img width="827" alt="MicrosoftTeams-image (39)" src="https://user-images.githubusercontent.com/74342449/175863462-43bea756-a2ac-4e30-9651-bde2a280201e.png">
+
+Build
+
+<img width="820" alt="MicrosoftTeams-image (40)" src="https://user-images.githubusercontent.com/74342449/175863707-075bfda7-071f-4c22-b6cf-11ba8da1c908.png">
 
 
 
