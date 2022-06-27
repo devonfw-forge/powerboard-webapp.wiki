@@ -98,7 +98,7 @@ It consists of 2 stages as described below:
 * Used fargate as the launch type. Fargate is a better option for high performance. <br/>
 * **Task** : This is a running container with the settings defined in the Task Definition. It can be thought of as an “instance” of a Task Definition. <br/>
 * **Service** : Defines long running tasks of the same Task Definition. This can be 1 running container or multiple running containers all using the same Task Definition.<br/>
-
+For credentials and account related information contact :[Przemyslaw Majtyka](przemyslaw.majtyka@capgemini.com)
 
 
 
