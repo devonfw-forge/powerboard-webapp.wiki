@@ -81,7 +81,6 @@ It consists of 2 stages as described below:
 * Select build type as single build.<br/>
 * Choose a name for output artifacts.<br/>
 
-
  **ECS**<br/>
 <br/>
 * Cluster is a logical grouping of tasks or services.<br/>
