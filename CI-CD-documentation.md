@@ -83,7 +83,7 @@ It consists of 2 stages as described below:
 * Select build type as single build.<br/>
 * Choose a name for output artifacts.<br/>
 
- **Deploy**<br/>
+**Deploy**
 <br/>
 * To prepare your application to run on Amazon ECS, you create a task definition. <br/.
 * **Task Definition** : The task definition is a text file, in JSON format, that describes one or more containers, up to a maximum of ten, that form your application. It can be thought of as a blueprint for your application. <br/>
