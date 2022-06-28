@@ -85,7 +85,7 @@ It consists of 2 stages as described below:
 
 **Deploy**
 <br/>
-* To prepare your application to run on Amazon ECS, you create a task definition. <br/.
+* To prepare your application to run on Amazon ECS, you create a task definition. <br/>
 * **Task Definition** : The task definition is a text file, in JSON format, that describes one or more containers, up to a maximum of ten, that form your application. It can be thought of as a blueprint for your application. <br/>
 * **Cluster** : Cluster is a logical grouping of tasks or services.<br/>
 * Create a cluster named **test-api-cluster**<br/>
