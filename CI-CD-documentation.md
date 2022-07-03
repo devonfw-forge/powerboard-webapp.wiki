@@ -7,7 +7,7 @@ Once logged in the user is now on the AWS management console.<br/>
 Search for "Code Pipeline"<br/>
 <br/>
 A pipeline is a workflow construct that describes how software changes go through a release process.<br/>
-Each pipeline is made up of a series of stages.<br/>
+Each pipeline is made up of a series of stages. The AWS CodePipeline is a fully managed, continuous delivery service that helps automate release pipelines for fast and reliable application and infrastructure updates
 
 There are 3 pipelines:
 
@@ -86,10 +86,17 @@ It consists of 2 stages as described below:
 **Deploy**
 <br/>
 * To prepare your application to run on Amazon ECS, you create a task definition. <br/>
-* **Task Definition** : The task definition is a text file, in JSON format, that describes one or more containers, up to a maximum of ten, that form your application. It can be thought of as a blueprint for your application. <br/>
-* **Cluster** : Cluster is a logical grouping of tasks or services.<br/>
-* Create a cluster named **test-api-cluster**<br/>
-* Configure service as below:<br/>
+* **Task Definition**<br/>
+    * A task definition is required to run Docker containers in Amazon ECS.
+    * It can be thought of as a blueprint for your application. 
+    * A task definition is a set of instructions that tells Amazon ECS how to run Docker containers. Task definitions are written in JSON or manually 
+      configured through the AWS Management Console.
+* **Cluster**<br/>
+    * Cluster is a logical grouping of tasks or services.<br/>
+    * Your tasks and services are run on infrastructure that is registered to a cluster. 
+    * Create a cluster named **test-api-cluster**<br/>
+
+
 
 <img width="540" alt="configure-service-ecs" src="https://user-images.githubusercontent.com/74342643/175868649-53007761-859f-4489-92e1-8c51889e1155.png">
 <br/>
@@ -98,6 +105,7 @@ It consists of 2 stages as described below:
 * Used fargate as the launch type. Fargate is a better option for high performance. <br/>
 * **Task** : This is a running container with the settings defined in the Task Definition. It can be thought of as an “instance” of a Task Definition. <br/>
 * **Service** : Defines long running tasks of the same Task Definition. This can be 1 running container or multiple running containers all using the same Task Definition.<br/>
+
 For credentials and account related information contact :[przemyslaw.majtyka@capgemini.com](przemyslaw.majtyka@capgemini.com)
 
 
