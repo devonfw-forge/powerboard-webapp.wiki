@@ -154,6 +154,7 @@ After executing the above steps we se the below screen<br/>
        sonar.typescript.lcov.reportPaths=coverage/lcov.info<br/>
 
 * Execute the below command to run sonar
+  *  **npm install sonar-scanner --save-dev**<br/>
   *  **npm run sonar**<br/>
 we see the below terminal once the above command runs successfully<br/>
 
