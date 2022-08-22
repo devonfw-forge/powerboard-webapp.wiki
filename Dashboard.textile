@@ -5,7 +5,7 @@ The dashboard is a visual display of Key Performance Indicators for a team. Belo
 
 When you create a new team with no data then the dashboard of the new team will be as shown below
 
-<img width="399" alt="Dashboard" src="https://user-images.githubusercontent.com/91549681/185949396-fa381218-1795-451d-99d3-6ca8fbfb9554.png">
+<img width="599" alt="Dashboard" src="https://user-images.githubusercontent.com/91549681/185949396-fa381218-1795-451d-99d3-6ca8fbfb9554.png">
 
 ### Team spirit 
 
