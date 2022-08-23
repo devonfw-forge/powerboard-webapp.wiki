@@ -3,10 +3,6 @@
 
 The dashboard is a visual display of Key Performance Indicators for a team. Below are the 5 KPI's displayed on the dashboard.
 
-When you create a new team with no data then the dashboard of the new team will be as shown below
-
-<img width="599" alt="Dashboard" src="https://user-images.githubusercontent.com/91549681/185949396-fa381218-1795-451d-99d3-6ca8fbfb9554.png">
-
 ### Team spirit 
 
 <img width="399" alt="TeamSpirit" src="https://user-images.githubusercontent.com/74342449/173515860-5448f601-9bbd-4241-8423-3bbc006003d5.PNG">
@@ -78,6 +74,12 @@ Details showed in velocity are mentioned below -
 * Committed: It shows total committed work of sprint.
 * Completed: It shows total work completed until now of current sprint.
 * Updated date: It shows the last updated date of the sprint.
+
+
+When you create a new team with no data then the dashboard of the new team will be as shown below
+
+<img width="599" alt="Dashboard" src="https://user-images.githubusercontent.com/91549681/185949396-fa381218-1795-451d-99d3-6ca8fbfb9554.png">
+
 		
 	
 	
