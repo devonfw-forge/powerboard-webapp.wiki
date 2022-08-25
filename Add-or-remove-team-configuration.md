@@ -11,11 +11,11 @@ In this screen, the admin can perform the following actions:
 * **Add Team** <br/>
 The admin can add a Team by clicking on "Add Team" Button on the right top corner. 
 On clicking this button, opens a popup screen where the details of the team:
-    * Team Name : Unique name of a team
-    * Team Code : Business code of a team
-    * Project Key : Represents the project key in JIRA
-    * AdCenter : AdCenter of a team
-    * Team Logo (Optional) <br/>
+    * **Team Name** : Unique name of a team
+    * **Team Code** : Business code of a team
+    * **Project Key** : Represents the project key in JIRA
+    * **AdCenter** : AdCenter of a team
+    * **Team Logo** (Optional) <br/>
 By submitting above details, the team will be added.
 
 * **Edit Team** <br/>
