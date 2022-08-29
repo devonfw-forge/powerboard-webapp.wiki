@@ -7,7 +7,40 @@ The configuration menu consists of the following 5 options:
 
 ## Edit team
 <img width="900" alt="TeamConfiguration" src="https://user-images.githubusercontent.com/74342449/173336442-1738b179-47ed-4816-ba6b-bcb43ab4bcce.PNG"><br/>
-In this section team code, project key and team logo can be configured.<br />
+In this section team code, project key, team logo and team spirit team name can be configured.<br />
+
+Below are the functionalities and response for edit team.
+
+**Functionality 1 :** Update Team Details
+1. If all the details of the team are unique and valid
+    * save details of the team. <br/>
+
+**Functionality 2 :** Update team spirit team name
+1. if Team spirit team name found in Team Spirit application.
+    * if team name already exists in database
+        * update team name in database and restart cron job.
+    * if team name doesn't exist in database
+        * add team name in database and start cron job.
+2. If Team Spirit team name not found in Team Spirit application.
+    * send error response "Team name not found in Team Spirit application.
+
+
+**Response:**
+	
+**Case 1:** Both team details and team spirit team name saved
+* shows acknowledgment as "Team updated successfully"	<br/>
+
+**case 2:** If team details not save and team spirit team name saved
+* shows error as "Unable to update team" <br/>
+
+**case 3:** if team details saved and team spirit team name not saved
+* shows error message as "Team name not found in Team spirit application"<br/>
+
+**case 4:** if both team details and team spirit team name not saved
+* shows error message as "Unable to update team"
+
+
+
 ***
 
 ## View members
