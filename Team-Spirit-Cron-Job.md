@@ -1,4 +1,5 @@
 # Team spirit cron job
+Team spirit cron job is responsible to fetch team spirit rating continuously from Team Spirit application and save the surveys with rating in db.
 
 ### Start cron job for a team
 1. Found team name in team spirit application 
@@ -18,6 +19,6 @@
 
 ### Restart cron job for a team
 1. if cron job for a team is already running
-    * stop cron job for a team using team id
-2. starts cron job for a team
+    * stop cron job for a team
+2. start cron job for a team
 
