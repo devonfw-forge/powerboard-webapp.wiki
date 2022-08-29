@@ -6,7 +6,9 @@ The admin can navigate to team configuration by clicking on the "configuration" 
 The configuration menu consists of the following 5 options:
 
 ## Edit team
-<img width="900" alt="TeamConfiguration" src="https://user-images.githubusercontent.com/74342449/173336442-1738b179-47ed-4816-ba6b-bcb43ab4bcce.PNG"><br/>
+<img width="824" alt="editTeam" src="https://user-images.githubusercontent.com/74342643/187192524-23511db0-a5fc-468a-a9d0-35a1c08adeae.PNG">
+
+<br/>
 In this section team code, project key, team logo and team spirit team name can be configured.<br />
 
 Below are the functionalities and response for edit team.
