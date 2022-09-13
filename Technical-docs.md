@@ -8,5 +8,5 @@
 [UI design](https://github.com/devonfw-forge/powerboard-webapp/wiki/UI-design)<br/>
 [Powerboard setup guide](https://github.com/devonfw-forge/powerboard-webapp/wiki/Powerboard-setup-guide)<br/>
 [CI-CD documentation](https://github.com/devonfw-forge/powerboard-webapp/wiki/CI-CD-documentation)<br/>
-[Team Spirit Cron Job](https://github.com/devonfw-forge/powerboard-webapp/wiki/Team-Spirit-Cron-Job)
+[Team Spirit Cron Job](https://github.com/devonfw-forge/powerboard-webapp/wiki/Team-Spirit-Cron-Job)<br/>
 [Resources](https://github.com/devonfw-forge/powerboard-webapp/wiki/Resources)
