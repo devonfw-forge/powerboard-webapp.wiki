@@ -11,8 +11,15 @@ Team spirit cron job is responsible to fetch team spirit rating continuously fro
 		        * start second cron job for every frequency days
 		        * terminates first cron job
             3. run second cron job for every frequency days
-		        * fetch latest survey and save in db if survey rating doesn't exist in db.
-						
+		        * fetch latest survey and save in db if survey rating doesn't exist in db
+        * case 2: surveys does not exist completed surveys and exists on going survey <br/>
+                    &ensp;1. Schedule first cron job latest survey end date <br/>
+                             &ensp; &ensp; &ensp; * fetch survey on trigger of cron job and save it in db <br/>
+                             &ensp; &ensp; &ensp; * start second cron job for every frequency days <br/>
+                             &ensp; &ensp; &ensp; * terminates first cron job <br/>
+                    &ensp;2. Run second cron for every frequency days <br/>
+                             &ensp; &ensp; &ensp; * fetch latest survey and save in db if survey doesn't exist in db.
+
 2. Team not found in team spirit application
     * send error message as "Team name not found in team spirit application.
 
